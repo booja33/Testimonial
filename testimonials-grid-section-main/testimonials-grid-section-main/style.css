@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Barlow Semi Condensed", sans-serif;
+} 
+
+main{
+    background-color: hsl(0, 0%, 100%);
+}
+
+main{
+    display: flex;
+    background-color: hsl(214, 17%, 92%);
+    justify-content: center;
+}
+
+main>section{
+    width: 80%;
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 20em  20em;
+    gap: 2em;
+    margin-top: 1em;
+    
+}
+
+main>section>article{
+    border-radius: 0.5em;
+    padding: 2em 2em;
+    
+}
+#one{
+    grid-column: span 2;
+    background-color: hsl(263, 55%, 52%);
+    color: white;
+    background-image: url(./images/bg-pattern-quotation.svg);
+    background-repeat: no-repeat;
+    background-position: top  right 2em ;
+    
+
+
+}
+#two{
+   background-color: hsl(224, 10%, 45%);
+    color: white;
+}
+#three{
+    grid-row: span 2;
+    background-color: hsl(260, 100%, 95%);
+    color: hsl(0, 0%, 7%);
+
+}
+
+#four{
+    background-color: hsl(0, 0%, 1020%);
+    color: hsl(0, 0%, 7%);
+}
+#five{
+    grid-column: span 2;
+    background-color: hsl(219, 29%, 14%);
+    color: white;
+}
+h3{
+    margin-bottom: 1em;
+}
+p{
+    line-height: 1.5em;
+    font-size: 0.8em;
+}
+
+article > .profile{
+    display: flex;
+   align-items: center;
+    gap: 1em;
+}
+.profile img{
+    border-radius: 50%;
+    width: 3em;
+    height: 3em;
+}
+.profile h3{
+    margin: 0;
+}
+
+.profile p{
+    margin: 0;
+    color: hsl(0, 0%, 46%);
+    font-size: 1em;
+    font-weight: 600;
+}
+
+
+article > .profile >div > h5{
+    font-weight: 300;
+    
+}
+
+article > .profile > div > h6{
+    margin-top: 0.5em;
+    font-weight: 600;
+}
+h3{
+    font-weight: 600;
+}
+article > .content > p{
+    margin-top: 1em;
+    font-size: 0.9em;
+}
+
+@media all and (max-width:375px){
+
+    main>section{
+    width: 80%;
+    display: block;
+    
+}
+main > section > article {
+    
+    margin-top: 2em;
+}
+}
